@@ -1,0 +1,12 @@
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\App.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\conexion\ConexionBD.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\controller\MainController.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\dao\PersistenciaException.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\dao\PocionDAO.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\dao\PocionSqlDAO.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\Launcher.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\model\ConBotellaReutilizable.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\model\Pocion.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\model\PocionMana.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\model\PocionVida.java
+C:\Users\Max\Desktop\AlquimiaArcana\src\main\java\cl\duoc\alquimia\model\Productor.java
