@@ -1,0 +1,12 @@
+cl\duoc\alquimia\controller\MainController.class
+cl\duoc\alquimia\model\PocionVida.class
+cl\duoc\alquimia\dao\PersistenciaException.class
+cl\duoc\alquimia\dao\PocionSqlDAO.class
+cl\duoc\alquimia\model\ConBotellaReutilizable.class
+cl\duoc\alquimia\Launcher.class
+cl\duoc\alquimia\conexion\ConexionBD.class
+cl\duoc\alquimia\model\Productor.class
+cl\duoc\alquimia\App.class
+cl\duoc\alquimia\dao\PocionDAO.class
+cl\duoc\alquimia\model\PocionMana.class
+cl\duoc\alquimia\model\Pocion.class
